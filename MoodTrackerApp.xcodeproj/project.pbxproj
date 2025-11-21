@@ -11,10 +11,6 @@
 		B30E51222ECF5BA2006EECD6 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B36FC1312ECF25490006ABBA /* WidgetKit.framework */; };
 		B30E51232ECF5BA2006EECD6 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B36FC1332ECF25490006ABBA /* SwiftUI.framework */; };
 		B30E51322ECF5BA3006EECD6 /* MoodTrackerWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B30E51212ECF5BA2006EECD6 /* MoodTrackerWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		B30E52E72ECFEB25006EECD6 /* service_id.png in Resources */ = {isa = PBXBuildFile; fileRef = B30E52E62ECFEB25006EECD6 /* service_id.png */; };
-		B30E52E82ECFEB25006EECD6 /* app_id.png in Resources */ = {isa = PBXBuildFile; fileRef = B30E52E52ECFEB25006EECD6 /* app_id.png */; };
-		B30E52E92ECFEB25006EECD6 /* service_id.png in Resources */ = {isa = PBXBuildFile; fileRef = B30E52E62ECFEB25006EECD6 /* service_id.png */; };
-		B30E52EA2ECFEB25006EECD6 /* app_id.png in Resources */ = {isa = PBXBuildFile; fileRef = B30E52E52ECFEB25006EECD6 /* app_id.png */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -45,8 +41,6 @@
 		B30E51212ECF5BA2006EECD6 /* MoodTrackerWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MoodTrackerWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		B30E514A2ECF5C50006EECD6 /* MoodTrackerWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MoodTrackerWidget.entitlements; sourceTree = "<group>"; };
 		B30E52562ECFCF8A006EECD6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		B30E52E52ECFEB25006EECD6 /* app_id.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = app_id.png; sourceTree = "<group>"; };
-		B30E52E62ECFEB25006EECD6 /* service_id.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = service_id.png; sourceTree = "<group>"; };
 		B36FC1312ECF25490006ABBA /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		B36FC1332ECF25490006ABBA /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 		B36FC14B2ECF25B30006ABBA /* MoodTrackerApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MoodTrackerApp.entitlements; sourceTree = "<group>"; };
@@ -123,8 +117,6 @@
 		FF0002 /* MoodTrackerApp */ = {
 			isa = PBXGroup;
 			children = (
-				B30E52E52ECFEB25006EECD6 /* app_id.png */,
-				B30E52E62ECFEB25006EECD6 /* service_id.png */,
 				B30E52562ECFCF8A006EECD6 /* Info.plist */,
 				B36FC14B2ECF25B30006ABBA /* MoodTrackerApp.entitlements */,
 				B36FC11D2ECEB0C10006ABBA /* Models */,
@@ -242,8 +234,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B30E52E72ECFEB25006EECD6 /* service_id.png in Resources */,
-				B30E52E82ECFEB25006EECD6 /* app_id.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -251,8 +241,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B30E52E92ECFEB25006EECD6 /* service_id.png in Resources */,
-				B30E52EA2ECFEB25006EECD6 /* app_id.png in Resources */,
 				AA0009 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
